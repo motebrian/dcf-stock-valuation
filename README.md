@@ -23,34 +23,6 @@ All monetary inputs are in **USD millions**, and shares outstanding is in **mill
 
 The Year 1–10 growth input is a single constant annual growth rate applied in each of the ten forecast years. Terminal value uses the Gordon Growth method. The discount rate must be greater than the terminal growth rate.
 
-## Run locally
-
-1. Install Python 3.10 or newer.
-2. Download or clone this repository.
-3. Open a terminal in the project folder.
-4. Install dependencies:
-
-   ```bash
-   pip install -r requirements.txt
-   ```
-
-5. Start the app:
-
-   ```bash
-   streamlit run app.py
-   ```
-
-Streamlit will print a local URL, usually `http://localhost:8501`.
-
-## Deploy free with Streamlit Community Cloud
-
-1. Create a GitHub account if you do not already have one.
-2. Create a **public** GitHub repository, for example `dcf-stock-valuation`.
-3. Upload `app.py`, `requirements.txt`, `README.md`, and `.gitignore` to the repository root.
-4. Go to [Streamlit Community Cloud](https://share.streamlit.io/) and sign in with GitHub.
-5. Choose **Create app**, select your repository and branch, and set the main file path to `app.py`.
-6. Deploy. Streamlit will install the packages listed in `requirements.txt`.
-
 ## Data and limitations
 
 The app uses `yfinance` to access Yahoo Finance data. `yfinance` is an unofficial open-source interface, not an official Yahoo Finance API. Data availability, field coverage, and request limits can change. The latest available daily close is not necessarily a live intraday quote. Shares outstanding, cash, and debt retrieved from Yahoo Finance may be missing, stale, or defined differently from company filings. Review and correct those inputs before relying on a valuation.
